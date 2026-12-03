@@ -6,7 +6,7 @@
 
 Predicting drug-likeness and cation stability of 2,4,8-trisubstituted adamantyl derivatives using DFT + Machine Learning.
 
-**Author:** Shibinas T | MSc Chemistry
+**Author:** Fathima Shibinas  | MSc Chemistry
 
 ## 🚀 Live Demo
 **[👉 Click Here To Open Drug Screener App](https://drugscreenerpy-8xyccmxcdp82b4xiqcthok.streamlit.app/)**
