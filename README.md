@@ -1,6 +1,6 @@
 # Adamantyl Drug Discovery - MSc Thesis + Cheminformatics
 
-## Project 1: FSKP Drug Screener (Streamlit + RDKit)
+## Project 1: Drug Screener (Streamlit + RDKit)
 Screens molecules for Lipinski drug-likeness and auto-saves results to Excel.
 
 **Key Finding:** 2,4,8-trisubstituted adamantyl derivatives:
