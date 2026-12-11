@@ -75,4 +75,4 @@ F3 derivative binds 1.6 kcal/mol STRONGER than commercial Amantadine. Small subs
 - Paracetamol vs COX-2: -6.4 kcal/mol
   
 ## Tech Stack
-Python, RDKit, Streamlit, Pandas, Scikit-learn, Matplotlib
+Python, RDKit, Streamlit, Pandas, Scikit-learn, Matplotlib, CB-Dock2, AutoDock Vina, PyMOL, RCSB PDB, Gaussian (DFT)
