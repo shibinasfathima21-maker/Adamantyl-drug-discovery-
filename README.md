@@ -13,7 +13,7 @@ Predicting drug-likeness and cation stability of 2,4,8-trisubstituted adamantyl 
 
 ---
 
-## Project 1: Drug Screener (Streamlit + RDKit)
+## Part 1: Drug Screener (Streamlit + RDKit)
 
 Screens molecules for Lipinski drug-likeness and auto-saves results to Excel.
 
@@ -26,7 +26,7 @@ Screens molecules for Lipinski drug-likeness and auto-saves results to Excel.
 
 ---
 
-## Project 2: ML Prediction of Cation Stability (Scikit-learn)
+## Part 2: ML Prediction of Cation Stability (Scikit-learn)
 
 Built ML model on MSc thesis data (HOMO-LUMO, NBO, EDA, MESP).
 
@@ -45,5 +45,34 @@ Studied via DFT, NBO E(2), EDA, MESP, HOMO-LUMO Gap.
 - CH3 (5.80 eV) and F (5.64 eV) most kinetically stable.
 - I showed strongest orbital donation (EDA -799 kcal/mol).
 
+
+---
+
+## 🚀 Part 3: Molecular Docking (NEW - CB-Dock2)
+
+**Target:** Influenza M2 Proton Channel (PDB: 6BKK)
+**Reference Drug:** Amantadine
+
+### Results - My MSc Molecules vs Flu
+
+| Molecule | Vina Score | Rank |
+|---|---|---|
+| F3-Adamantyl | -8.6 kcal/mol | 1st - BEST |
+| Cl3-Adamantyl | -7.5 kcal/mol | 2nd - Tie |
+| CH3-Adamantyl | -7.5 kcal/mol | 2nd - Tie |
+| Amantadine | -7.0 kcal/mol | 4th |
+| Br3-Adamantyl | -6.8 kcal/mol | 5th |
+| I3-Adamantyl | -4.9 kcal/mol | 6th |
+
+**Trend: F3 > Cl3 = CH3 > Amantadine > Br3 > I3**
+
+### Key Finding
+F3 derivative binds 1.6 kcal/mol STRONGER than commercial Amantadine. Small substituents fit M2 channel perfectly. Bulky halogens (Br, I) suffer steric hindrance. DFT stability matches docking affinity.
+
+### Other Docking
+- Curcumin vs COX-2 (4PH9): -9.0 kcal/mol
+- Ibuprofen vs COX-2: -7.4 kcal/mol
+- Paracetamol vs COX-2: -6.4 kcal/mol
+  
 ## Tech Stack
 Python, RDKit, Streamlit, Pandas, Scikit-learn, Matplotlib
